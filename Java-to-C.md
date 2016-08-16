@@ -13,14 +13,16 @@ These are the commits involved in making this change
 These are all the files that were modified in order to switch from Java to C, with a little summary of the changes that were made to each one
 * [server/api/cli/cli.controller.js](../../blob/master/server/api/cli/cli.controller.js) 
  * This is where the REAL difference is. Here we control how the code is compiled and run
-* [client/app/lessons/questionInstructions/question-instructions.html](../../blob/master/client/app/lessons/questionInstructions/question-instructions.html)
 * [client/app/admin/editContent/editContent.controller.js](../../blob/master/client/app/admin/editContent/editContent.controller.js)
  * Changed to user `fileName` instead of `className`
  * Changed syntax highlighting on line 241
-* [client/app/admin/editContent/editContent.html](../../blob/master/client/app/admin/editContent/editContent.html)
-* [client/app/admin/allQuestions/allQuestions.html](../../blob/master/client/app/admin/allQuestions/allQuestions.html)
 * [client/app/lessons/lessons.controller.js](../../blob/master/client/app/lessons/lessons.controller.js)
  * Changed editor syntax highlighting to C on line 29
 * [client/app/lessons/topics/topics.controller.js](../../blob/master/client/app/lessons/topics/topics.controller.js)
  * Changed every `.java` to `.c`
  * Changed syntax highlighting on line 284
+
+The changes to html files mainly involved changing the wording of instructions to describe C instead of Java
+* [client/app/admin/editContent/editContent.html](../../blob/master/client/app/admin/editContent/editContent.html)
+* [client/app/admin/allQuestions/allQuestions.html](../../blob/master/client/app/admin/allQuestions/allQuestions.html)
+* [client/app/lessons/questionInstructions/question-instructions.html](../../blob/master/client/app/lessons/questionInstructions/question-instructions.html)
